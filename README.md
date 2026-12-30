@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Tuan
 
-<!--
-**ltatuan/ltatuan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Civil engineer working on land development and infrastructure projects
+in the US and Australia.
 
-Here are some ideas to get you started:
+**What I do**
+- Stormwater: hydrology, hydraulics, WQMP calculations
+- Grading, road profiles, water and sewer plans
+- Civil 3D, HydroCAD, Storm and Sanitary Analysis (SSA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm building**
+- [stormwater-calcs](https://github.com/ltatuan/stormwater-calcs) (US):
+  TR-55, Rational Method and Southern California WQMP calculations,
+  tested against the source documents
+- [au-road-profile-checks](https://github.com/ltatuan/au-road-profile-checks) (Australia):
+  vertical curve and stopping sight distance checks that read Civil 3D
+  LandXML, tested against published Main Roads WA values
+
+I build these tools with AI coding agents and check the engineering
+against published references.
